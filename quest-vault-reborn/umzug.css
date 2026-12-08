@@ -1,0 +1,169 @@
+/* Umzugsseite der alten Adresse. Helle Pergament-Anmutung, Systemschrift. */
+:root {
+  --pergament: #e9dcc0;
+  --karte: #f4ead3;
+  --text: #3b2a1a;
+  --text-leise: #6a5440;
+  --gold: #9a7b3c;
+  --gold-dunkel: #7a5f2a;
+  --gold-tief: #5e4920;
+  --rand: #cdb98f;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+  background: var(--pergament);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.karte {
+  width: 100%;
+  max-width: 38rem;
+  background: var(--karte);
+  border: 1px solid var(--rand);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 2px 12px rgba(59, 42, 26, 0.12);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+  color: var(--gold-dunkel);
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+
+.vorspann {
+  color: var(--text-leise);
+  margin-bottom: 0.25rem;
+}
+
+.neue-adresse {
+  margin: 0 0 1.75rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.neue-adresse a {
+  color: var(--gold-dunkel);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.abschnitt {
+  border-top: 1px solid var(--rand);
+  padding-top: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.fund {
+  font-weight: 600;
+  padding: 0.6rem 0.8rem;
+  background: rgba(154, 123, 60, 0.12);
+  border-left: 3px solid var(--gold);
+  border-radius: 4px;
+}
+
+.schritte {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.schritte li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+.schritt-titel {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-leise);
+}
+
+.knopf {
+  display: inline-block;
+  min-height: 44px;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid var(--gold-tief);
+  border-radius: 8px;
+  /* #fffaf0 auf --gold-dunkel ergibt etwa 5,8:1 (nötig 4,5:1). */
+  background: var(--gold-dunkel);
+  color: #fffaf0;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.knopf:hover:not(:disabled) {
+  background: var(--gold-tief);
+}
+
+.knopf:focus-visible,
+.neue-adresse a:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
+}
+
+.knopf:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.status {
+  font-size: 0.95rem;
+  color: var(--text-leise);
+}
+
+.hinweis p {
+  font-size: 0.95rem;
+  color: var(--text-leise);
+}
+
+.fuss {
+  max-width: 38rem;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-leise);
+  text-align: center;
+}

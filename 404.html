@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#e9dcc0">
+  <title>Quest Vault Reborn ist umgezogen</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/quest-vault-reborn/umzug.css">
+  <script src="/quest-vault-reborn/umzug.js" defer></script>
+</head>
+<body>
+  <main class="karte">
+    <h1>Quest Vault Reborn ist umgezogen</h1>
+    <p class="vorspann">Die App findest du jetzt unter dieser Adresse:</p>
+    <p class="neue-adresse">
+      <a href="https://quest-vault-reborn.lagrangestudio.dev/">quest-vault-reborn.lagrangestudio.dev</a>
+    </p>
+
+    <section class="abschnitt" aria-labelledby="daten-titel">
+      <h2 id="daten-titel">Deine Daten mitnehmen</h2>
+      <p>Gespeicherte Quests, Kampagnen, Erweiterungen und Einstellungen liegen in deinem Browser und sind an diese alte Adresse gebunden. Sie ziehen nicht von selbst mit, deshalb nimmst du sie mit einer Sicherungsdatei mit.</p>
+      <p id="fund" class="fund" aria-live="polite" hidden></p>
+
+      <ol class="schritte">
+        <li id="schritt-sicherung" hidden>
+          <span class="schritt-titel">Schritt 1</span>
+          <button id="sicherung-knopf" type="button" class="knopf" disabled>Sicherung herunterladen</button>
+          <span id="sicherung-status" class="status" aria-live="polite"></span>
+        </li>
+        <li>
+          <span id="schritt-wechsel-titel" class="schritt-titel">Wechseln</span>
+          <a class="knopf knopf-link" href="https://quest-vault-reborn.lagrangestudio.dev/sicherung">Zur neuen Adresse</a>
+          <span class="status">Dort öffnet sich die Seite &bdquo;Sicherung&ldquo; (auch in der Seitenleiste). Unter &bdquo;Sicherung einspielen&ldquo; tippst du auf &bdquo;Sicherungsdatei auswählen&ldquo;, wählst die Datei und tippst danach auf &bdquo;Übernehmen&ldquo;.</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="abschnitt hinweis" aria-labelledby="ios-titel">
+      <h2 id="ios-titel">Installierte App auf iPhone oder iPad</h2>
+      <p>Eine App auf dem Home-Bildschirm hat einen eigenen Speicher, getrennt von Safari. Deshalb in dieser Reihenfolge: Sicherung hier herunterladen, die neue Adresse in Safari öffnen und über Teilen mit &bdquo;Zum Home-Bildschirm&ldquo; hinzufügen, dann die neue App vom Home-Bildschirm öffnen und die Sicherung dort einspielen. Lösche die alte App erst, wenn deine Quests in der neuen App zu sehen sind.</p>
+      <p>Deine Daten bleiben auf diesem Gerät an der alten Adresse liegen, bis du die alte App löschst oder die Website-Daten entfernst.</p>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <p>Inoffizielles Fanprojekt. Nicht verbunden mit Fantasy Flight Games oder Asmodee.</p>
+  </footer>
+</body>
+</html>
